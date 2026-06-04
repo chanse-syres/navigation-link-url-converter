@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Navigation Link URL Converter",
+  "description": "Replaces visible navigation link text with each link's actual URL.",
+  "version": "1.0.0",
+  "homepage_url": "https://github.com/chanse-syres/navigation-link-url-converter",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
